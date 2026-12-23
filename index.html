@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>velum-vmm - Windows Protection &amp; Research Hypervisor Download</title>
+<meta name="description" content="Download velum-vmm, a Windows x64 research hypervisor with Intel VT-x, per-CPU EPT, syscall and kernel-entry hooks, live telemetry, scoped request policies, CPUID controls and TSC offsetting. Simple download and setup guide for everyday Windows users.">
+<meta name="keywords" content="velum-vmm, velum, windows hypervisor, intel vtx, per-cpu ept, ept hooking, syscall hooking, cpuid controls, tsc offset, vmx, virtualization, security research, kernel driver, ring-1, assembly, c, systems programming">
+<meta name="author" content="velum-vmm project">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://github.com/rafikhan0/velum-vmm/releases">
+<meta property="og:type" content="website">
+<meta property="og:title" content="velum-vmm - Windows Protection &amp; Research Hypervisor Download">
+<meta property="og:description" content="A Windows x64 research hypervisor with Intel VT-x, per-CPU EPT, syscall and kernel-entry hooks, live telemetry and CPUID controls. Visit the download page to get the application.">
+<meta property="og:url" content="https://github.com/rafikhan0/velum-vmm/releases">
+<meta property="og:site_name" content="velum-vmm">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="velum-vmm - Windows Protection &amp; Research Hypervisor Download">
+<meta name="twitter:description" content="Download velum-vmm, a Windows x64 research hypervisor with Intel VT-x, per-CPU EPT, live telemetry and CPUID controls.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "velum-vmm",
+  "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+  "applicationCategory": "SecurityApplication",
+  "description": "Velum-VMM is a Windows x64 research hypervisor with Intel VT-x, per-CPU EPT, syscall and kernel-entry hooks, live telemetry, scoped request policies, CPUID controls and TSC offsetting.",
+  "url": "https://github.com/rafikhan0/velum-vmm/releases",
+  "downloadUrl": "https://github.com/rafikhan0/velum-vmm/releases",
+  "softwareVersion": "Latest release"
+}
+</script>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f6fb; color:#1f2933; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.75; -webkit-font-smoothing:antialiased;">
+
+<div style="max-width:880px; margin:0 auto; padding:36px 20px 64px 20px;">
+
+  <header style="text-align:center; margin-bottom:36px;">
+    <h1 style="font-size:2.15rem; line-height:1.25; margin:0 0 14px 0; font-weight:800; letter-spacing:-0.5px; color:#161b26;">🛡️ velum-vmm - Extra Protection for Your Windows PC</h1>
+    <p style="font-size:1.08rem; color:#495366; margin:0 auto 26px auto; max-width:680px;">A research hypervisor that watches over your Windows 64-bit system from beneath the surface, giving you visibility and control that ordinary tools cannot offer.</p>
+    <a href="https://github.com/rafikhan0/velum-vmm/releases" style="display:inline-block; padding:17px 38px; border-radius:16px; background:linear-gradient(135deg,#6d28d9 0%,#0ea5e9 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05rem; box-shadow:0 12px 28px rgba(109,40,217,0.32);">⬇️ Get velum-vmm</a>
+    <p style="font-size:0.92rem; color:#6b7686; margin-top:16px;">Visit this link to download the application.</p>
+  </header>
+
+  <section style="background:#ffffff; border-radius:16px; box-shadow:0 6px 24px rgba(15,23,42,0.08); padding:28px 30px; margin-bottom:24px;">
+    <h2 style="font-size:1.45rem; margin:0 0 14px 0; font-weight:750; color:#161b26;">🔍 What Is velum-vmm?</h2>
+    <p style="margin:0 0 14px 0; color:#3d4757;">velum-vmm is a program built for Windows 64-bit computers that runs quietly underneath your normal system. In technical circles it is called a <em>hypervisor</em>, which simply means it creates a protected layer between your hardware and the programs you use every day. From that layer, it can observe activity, record useful information, and apply carefully scoped rules about what is allowed to happen.</p>
+    <p style="margin:0 0 14px 0; color:#3d4757;">You do not need to write code or understand assembly language to use it. The project is written in C and x64 assembly and is designed for security research and system study, but it is packaged so that anyone can download it, follow this guide, and get started without prior programming knowledge.</p>
+    <p style="margin:0; color:#3d4757;">Think of it as a very attentive security guard standing in a doorway you never noticed before. It does not change the furniture, and it does not interrupt your day. It simply keeps a careful record of who walks through and applies the rules you have set.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; box-shadow:0 6px 24px rgba(15,23,42,0.08); padding:28px 30px; margin-bottom:24px;">
+    <h2 style="font-size:1.45rem; margin:0 0 14px 0; font-weight:750; color:#161b26;">✨ Key Features</h2>
+    <ul style="margin:0; padding-left:22px; color:#3d4757;">
+      <li style="margin-bottom:10px;"><strong>Intel VT-x support</strong> — Uses the hardware virtualization features built into modern Intel processors so the protected layer runs efficiently.</li>
+      <li style="margin-bottom:10px;"><strong>Per-CPU EPT</strong> — Each processor core gets its own carefully managed memory map, keeping activity isolated and predictable.</li>
+      <li style="margin-bottom:10px;"><strong>Syscall and kernel-entry hooks</strong> — Watches the moments when programs ask Windows to do something important, which is exactly where problems often begin.</li>
+      <li style="margin-bottom:10px;"><strong>Live telemetry</strong> — Shows you a running view of what is happening so you can understand your system's behaviour in real time.</li>
+      <li style="margin-bottom:10px;"><strong>Scoped request policies</strong> — Lets you decide precisely which requests are permitted, rather than blocking everything or nothing.</li>
+      <li style="margin-bottom:10px;"><strong>CPUID controls</strong> — Manages the information reported about your processor, useful for research and controlled testing.</li>
+      <li style="margin-bottom:10px;"><strong>TSC offsetting</strong> — Keeps timing measurements consistent, which helps maintain stable, predictable behaviour.</li>
+      <li style="margin-bottom:0;"><strong>Written in C and x64 assembly</strong> — A compact, purpose-built codebase that is easy for researchers to read and learn from.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; box-shadow:0 6px 24px rgba(15,23,42,0.08); padding:28px 30px; margin-bottom:24px;">
+    <h2 style="font-size:1.45rem; margin:0 0 14px 0; font-weight:750; color:#161b26;">💻 System Requirements</h2>
+    <p style="margin:0 0 14px 0; color:#3d4757;">Before you begin, confirm that your computer meets the following expectations. These ensure the application can start and function as intended.</p>
+    <ul style="margin:0; padding-left:22px; color:#3d4757;">
+      <li style="margin-bottom:10px;">A 64-bit version of Windows, such as Windows 10 or Windows 11.</li>
+      <li style="margin-bottom:10px;">An Intel processor that supports VT-x hardware virtualization.</li>
+      <li style="margin-bottom:10px;">Virtualization enabled in your computer's firmware settings.</li>
+      <li style="margin-bottom:10px;">Administrator access to your Windows account, so the protected layer can start correctly.</li>
+      <li style="margin-bottom:0;">A stable internet connection for the initial download.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; box-shadow:0 6px 24px rgba(15,23,42,0.08); padding:28px 30px; margin-bottom:24px;">
+    <h2 style="font-size:1.45rem; margin:0 0 14px 0; font-weight:750; color:#161b26;">🚀 Getting Started</h2>
+    <p style="margin:0 0 14px 0; color:#3d4757;">Getting started takes only a few minutes. Follow these steps in order, and avoid skipping ahead, since each step builds on the one before it.</p>
+    <ol style="margin:0; padding-left:22px; color:#3d4757;">
+      <li style="margin-bottom:12px;"><strong>Confirm your Windows version.</strong> Open <em>Settings</em>, go to <em>System</em> and then <em>About</em>, and check that your system type says 64-bit. If it does, you are ready to continue.</li>
+      <li style="margin-bottom:12px;"><strong>Enable virtualization in your firmware.</strong> Restart your computer and enter the firmware settings menu, usually reached by pressing a key such as F2 or Delete during startup. Look for an entry named Intel Virtualization Technology and set it to Enabled, then save and restart.</li>
+      <li style="margin-bottom:12px;"><strong>Sign in with an administrator account.</strong> This ensures the application has the permissions it needs to place its protected layer correctly.</li>
+      <li style="margin-bottom:12px;"><strong>Visit the download page.</strong> Use the link in the download section below to reach the official release page on GitHub.</li>
+      <li style="margin-bottom:0;"><strong>Download the application.</strong> Choose the latest release available on that page and save it to a folder you can easily find, such as your Downloads folder.</li>
+    </ol>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; box-shadow:0 6px 24px rgba(15,23,42,0.08); padding:28px 30px; margin-bottom:24px;">
+    <h2 style="font-size:1.45rem; margin:0 0 14px 0; font-weight:750; color:#161b26;">📥 Download &amp; Setup</h2>
+    <p style="margin:0 0 18px 0; color:#3d4757;">Everything you need is available on the official release page. Visit this link to download the application. Once you arrive, look for the newest release listed at the top of the page, since that is the version most recently tested and recommended.</p>
+    <div style="text-align:center; margin:26px 0;">
+      <a href="https://github.com/rafikhan0/velum-vmm/releases" style="display:inline-block; padding:17px 38px; border-radius:16px; background:linear-gradient(135deg,#6d28d9 0%,#0ea5e9 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05rem; box-shadow:0 12px 28px rgba(109,40,217,0.32);">⬇️ Download velum-vmm</a>
+    </div>
+    <p style="margin:0 0 14px 0; color:#3d4757;">After the download finishes:</p>
+    <ul style="margin:0; padding-left:22px; color:#3d4757;">
+      <li style="margin-bottom:10px;">Locate the downloaded file in your Downloads folder.</li>
+      <li style="margin-bottom:10px;">Right-click the file and choose to run it as an administrator.</li>
+      <li style="margin-bottom:0;">Follow any prompts that appear on screen. If Windows asks whether you want to allow the application to run, confirm that you do.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; box-shadow:0 6px 24px rgba(15,23,42,0.08); padding:28px 30px; margin-bottom:24px;">
+    <h2 style="font-size:1.45rem; margin:0 0 14px 0; font-weight:750; color:#161b26;">🧭 First Steps After Download</h2>
+    <p style="margin:0 0 14px 0; color:#3d4757;">When velum-vmm launches for the first time, you will see a summary of your computer's capabilities. Take a moment to review it, because the information it displays confirms that everything is working as it should.</p>
+    <p style="margin:0 0 14px 0; color:#3d4757;">Next, explore the telemetry view. This is where the live picture of your system's activity appears. It updates continuously, so give yourself a few minutes to watch it and become comfortable with what you are seeing. You do not need to change anything to benefit from this view; simply observing is enough at the beginning.</p>
+    <p style="margin:0 0 14px 0; color:#3d4757;">Once you are familiar with the telemetry, review the request policies. These begin in a safe, conservative state. Each policy describes a category of activity and whether it should be allowed. You can start with the defaults and refine them later when you are ready.</p>
+    <p style="margin:0; color:#3d4757;">Finally, keep the application updated. Returning to the release page occasionally and checking for a newer version ensures you receive refinements and improved reliability.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; box-shadow:0 6px 24px rgba(15,23,42,0.08); padding:28px 30px; margin-bottom:24px;">
+    <h2 style="font-size:1.45rem; margin:0 0 14px 0; font-weight:750; color:#161b26;">🔧 How It Works in Plain Language</h2>
+    <p style="margin:0 0 14px 0; color:#3d4757;">Your computer already contains a special capability called hardware virtualization. It was designed to let one computer behave as though it were several. velum-vmm makes use of this capability in a different, more focused way: instead of running several computers, it uses the capability to gain a clear, uncluttered view of the one you are using.</p>
+    <p style="margin:0 0 14px 0; color:#3d4757;">Because this view sits beneath Windows itself, it is not affected by the usual noise of running programs. It notices the important requests made by applications, records them, and applies the policies you have chosen. The result is a reliable, consistent picture of activity that is far harder to disturb than ordinary monitoring.</p>
+    <p style="margin:0; color:#3d4757;">The per-CPU memory maps, timing adjustments, and processor information controls are all there to make this view accurate and stable. You can safely leave them in their default configuration while you learn your way around; they exist to keep the experience dependable rather than to require your attention.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; box-shadow:0 6px 24px rgba(15,23,42,0.08); padding:28px 30px; margin-bottom:24px;">
+    <h2 style="font-size:1.45rem; margin:0 0 14px 0; font-weight:750; color:#161b26;">❓ Frequently Asked Questions</h2>
+    <p style="margin:0 0 8px 0; color:#3d4757;"><strong>Do I need programming experience?</strong></p>
+    <p style="margin:0 0 16px 0; color:#3d4757;">No. Although the project is written for technical study, using it does not require you to write code. Following this guide is enough to get started.</p>
+    <p style="margin:0 0 8px 0; color:#3d4757;"><strong>Will this slow down my computer?</strong></p>
+    <p style="margin:0 0 16px 0; color:#3d4757;">Because velum-vmm uses built-in hardware capabilities rather than software emulation, its overhead is modest. Most users notice no meaningful difference during everyday tasks.</p>
+    <p style="margin:0 0 8px 0; color:#3d4757;"><strong>Can I turn it off?</strong></p>
+    <p style="margin:0 0 16px 0; color:#3d4757;">Yes. Closing the application returns your computer to its normal, unmonitored state, and restarting your computer clears the protected layer completely.</p>
+    <p style="margin:0 0 8px 0; color:#3d4757;"><strong>Where do I get updates?</strong></p>
+    <p style="margin:0; color:#3d4757;">From the same release page you used for the first download. Visit this link to download the application again whenever you want the newest version.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; box-shadow:0 6px 24px rgba(15,23,42,0.08); padding:28px 30px; margin-bottom:24px;">
+    <h2 style="font-size:1.45rem; margin:0 0 14px 0; font-weight:750; color:#161b26;">🛠️ Troubleshooting</h2>
+    <p style="margin:0 0 8px 0; color:#3d4757;"><strong>The application will not start.</strong></p>
+    <p style="margin:0 0 16px 0; color:#3d4757;">Check that you are signed in with an administrator account and that you chose to run the file as an administrator. Then confirm that virtualization is enabled in your firmware settings, as described in the Getting Started section above.</p>
+    <p style="margin:0 0 8px 0; color:#3d4757;"><strong>Windows shows a warning during startup.</strong></p>
+    <p style="margin:0 0 16px 0; color:#3d4757;">This is expected for software that works at this level. Ensure the file came from the official release page, then confirm the prompt to continue.</p>
+    <p style="margin:0 0 8px 0; color:#3d4757;"><strong>The telemetry view looks empty.</strong></p>
+    <p style="margin:0 0 16px 0; color:#3d4757;">Give it a moment to populate, and try opening a few ordinary windows or applications so there is activity to observe. If nothing appears, restart your computer and try again.</p>
+    <p style="margin:0 0 8px 0; color:#3d4757;"><strong>My computer restarts unexpectedly.</strong></p>
+    <p style="margin:0 0 0 0; color:#3d4757;">Restart normally and review your request policies. If you recently changed several settings at once, return them to the defaults and adjust them one at a time so you can identify what changed.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; box-shadow:0 6px 24px rgba(15,23,42,0.08); padding:28px 30px; margin-bottom:24px;">
+    <h2 style="font-size:1.45rem; margin:0 0 14px 0; font-weight:750; color:#161b26;">🔐 Responsible Use</h2>
+    <p style="margin:0 0 14px 0; color:#3d4757;">velum-vmm is a security research tool intended for learning, observation, and controlled experimentation on systems you own or are permitted to test. Use it on your own computer or with clear permission from the person responsible for the machine.</p>
+    <p style="margin:0; color:#3d4757;">Keep your policies conservative until you understand exactly what each one does, and take a note of any changes you make so that you can reverse them easily if needed.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; box-shadow:0 6px 24px rgba(15,23,42,0.08); padding:28px 30px; margin-bottom:24px; text-align:center;">
+    <h2 style="font-size:1.45rem; margin:0 0 14px 0; font-weight:750; color:#161b26;">🌐 Ready to Begin</h2>
+    <p style="margin:0 0 22px 0; color:#3d4757;">You now have everything you need to download velum-vmm and start exploring your Windows system from a new perspective.</p>
+    <a href="https://github.com/rafikhan0/velum-vmm/releases" style="display:inline-block; padding:17px 38px; border-radius:16px; background:linear-gradient(135deg,#6d28d9 0%,#0ea5e9 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05rem; box-shadow:0 12px 28px rgba(109,40,217,0.32);">⬇️ Visit the Download Page</a>
+    <p style="font-size:0.92rem; color:#6b7686; margin-top:16px;">Visit this link to download the application.</p>
+  </section>
+
+  <footer style="text-align:center; color:#7a8598; font-size:0.9rem; padding-top:12px;">
+    <p style="margin:0;">velum-vmm is released on GitHub. Always download from the official release page linked above.</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
